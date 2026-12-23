@@ -1,0 +1,11 @@
+{
+  "name": "claude-auto-handoff",
+  "owner": { "name": "Ben Hudelson" },
+  "plugins": [
+    {
+      "name": "auto-handoff",
+      "source": "./",
+      "description": "When a conversation gets long: saves a handoff, clears the conversation, and resumes from the handoff."
+    }
+  ]
+}

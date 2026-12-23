@@ -1,0 +1,9 @@
+{
+  "name": "auto-handoff",
+  "version": "1.0.0",
+  "description": "When a conversation gets long: saves a handoff, clears the conversation, and resumes from the handoff.",
+  "userConfig": {
+    "softLimit": { "type": "number", "title": "Soft limit (tokens)", "description": "Hand off at the next clean stopping point past this many tokens. Never more than 65% of the model's context window.", "default": 200000 },
+    "hardLimit": { "type": "number", "title": "Hard limit (tokens)", "description": "Hand off at the first pause past this many tokens, even with work unfinished. Never more than 75% of the model's context window.", "default": 270000 }
+  }
+}
